@@ -3,15 +3,15 @@ A software or code license is a contract that indicates what guidelines must be 
 ## Types of licenses
 Although there are many types of licenses There are 5 general types for clasificate them.
 
-[**Public domain**]
+[**Public domain**](https://github.com/Bankaster/Software-Code-Licenses/wiki/Software-and-code-licenses#public-domain)
 
-[**Lesser general public**]
+[**Lesser general public**](https://github.com/Bankaster/Software-Code-Licenses/wiki/Software-and-code-licenses#public-domainlesser-general-public)
 
-[**Permissive**]
+[**Permissive**](https://github.com/Bankaster/Software-Code-Licenses/wiki/Software-and-code-licenses#permissive)
 
-[**Copyleft**]
+[**Copyleft**](https://github.com/Bankaster/Software-Code-Licenses/wiki/Software-and-code-licenses#copyleft)
 
-[**Proprietary**]
+[**Proprietary**](https://github.com/Bankaster/Software-Code-Licenses/wiki/Software-and-code-licenses#proprietary)
 
 ## Public domain
 Public domain licenses has no legal, copyright or editing restrictions associated with it. It is free and open-source software that can be publicly modified, distributed or sold without any restrictions. An example of public domain software are SQLite or I2P.
@@ -27,7 +27,10 @@ This type of license will establish some requirements for distribution or modifi
  
 ### Blibliography
 [Types of software licenses](https://www.tecnologia-informatica.com/tipos-licencias-software-libre-comercial/)
+
 [Software license](https://www.techtarget.com/searchcio/definition/software-license)
+
 [www.techopedia.com](https://www.techopedia.com/)
+
 
 [Return up]
